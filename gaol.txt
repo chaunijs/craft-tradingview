@@ -1,0 +1,7 @@
+I want to load skills craft anything.
+ref: https://github.com/storytold/craft-anything
+source: 
+1. https://github.com/tradingview
+2. https://github.com/AnalyzerREST/python-tradingview-ta
+Goal: create craft trading view to imitate UX/UI and function.
+Constraint: Don't need to do quickly! quality is first.
